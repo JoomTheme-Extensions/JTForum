@@ -1,0 +1,26 @@
+/* Keep component styles scoped to JT Forum and compatible with RTL. */
+.jtforum {
+    padding-block: 1rem;
+    overflow-wrap: anywhere;
+}
+
+/* Let Atum shrink the content column alongside its collapsed sidebar. */
+body.com_jtforum.view-moderation .container-main {
+    min-inline-size: 0;
+}
+
+.jt-dashboard-recent {position:relative;container-type:inline-size}
+.jt-dashboard-recent summary.card-header {display:list-item;cursor:pointer;padding-inline-end:13rem;line-height:1.6}
+.jt-dashboard-recent .jt-dashboard-all {position:absolute;inset-inline-end:1rem;top:.5rem;line-height:1.6}
+.jt-dashboard-recent .list-group {max-height:min(15rem,45vh);overflow-y:auto}
+.jt-dashboard-recent .list-group-item {flex-shrink:0}
+.jt-dashboard-recent :focus-visible {outline:2px solid currentColor;outline-offset:-2px}
+@container (max-width: 30rem) {
+    .jt-dashboard-recent summary.card-header {padding-inline-end:1rem}
+    .jt-dashboard-recent .jt-dashboard-all {position:static;padding:.5rem 1rem}
+}
+.jt-dashboard-recent.card > details {padding:0;margin:0;border:0;background:transparent;box-shadow:none}
+.jt-dashboard-recent.card > details > summary.card-header {margin:0;padding-block:.65rem;padding-inline-start:1rem}
+.jt-dashboard-recent.card > details:not([open]) > ul {display:none}
+.jt-dashboard-recent.card .jt-dashboard-all {top:.65rem}
+.jt-dashboard-recent.card .list-group {margin:0;max-height:min(15.5rem,45vh)}

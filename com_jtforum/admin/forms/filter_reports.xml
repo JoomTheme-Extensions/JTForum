@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+    <fields name="filter">
+        <field name="search" type="text" label="JSEARCH_FILTER" inputmode="search" hint="JSEARCH_FILTER" maxlength="180"/>
+        <field name="state" type="list" label="JSTATUS" class="js-select-submit-on-change">
+            <option value="">COM_JTFORUM_ALL_STATES</option>
+            <option value="1">COM_JTFORUM_RESOLVED</option>
+            <option value="0">COM_JTFORUM_OPEN</option>
+        </field>
+        <field name="category" type="list" label="JCATEGORY" class="js-select-submit-on-change">
+            <option value="">JOPTION_SELECT_CATEGORY</option>
+        </field>
+    </fields>
+    <fields name="list">
+        <field name="fullordering" type="list" label="JGLOBAL_SORT_BY" default="a.created DESC" class="js-select-submit-on-change">
+            <option value="t.title DESC">JGLOBAL_TITLE_DESC</option>
+            <option value="t.title ASC">JGLOBAL_TITLE_ASC</option>
+            <option value="u.name DESC">COM_JTFORUM_BY_DESC</option>
+            <option value="u.name ASC">COM_JTFORUM_BY_ASC</option>
+            <option value="a.created DESC">JDATE_DESC</option>
+            <option value="a.created ASC">JDATE_ASC</option>
+            <option value="c.title DESC">JCATEGORY_DESC</option>
+            <option value="c.title ASC">JCATEGORY_ASC</option>
+        </field>
+        <field name="limit" type="list" label="JGLOBAL_LIST_LIMIT" default="20" class="js-select-submit-on-change">
+            <option value="10">10</option>
+            <option value="20">20</option>
+            <option value="30">30</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+        </field>
+    </fields>
+</form>

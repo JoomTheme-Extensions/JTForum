@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <fieldset name="dashboard" label="COM_JTFORUM_MENU_DASHBOARD">
+        <field name="dash_stats" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="COM_JTFORUM_DASH_STATS">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="dash_recent" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="COM_JTFORUM_DASH_RECENT">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="dash_reports" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="COM_JTFORUM_DASH_REPORTS">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="dash_shortcuts" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="COM_JTFORUM_DASH_SHORTCUTS">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="dash_limit" type="list" default="5" filter="integer" showon="dash_recent:1" label="COM_JTFORUM_DASH_LIMIT">
+            <option value="3">3</option><option value="5">5</option><option value="10">10</option><option value="20">20</option>
+        </field>
+    </fieldset>
+    <fieldset name="community" label="COM_JTFORUM_HUB_COMMUNITY">
+        <field name="list_category_icon" label="COM_JTFORUM_LIST_CATEGORY_ICON" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="0"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="topic_prefixes" label="COM_JTFORUM_PREFIXES" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_menu" label="COM_JTFORUM_HUB_MENU" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_avatar" label="COM_JTFORUM_HUB_AVATAR" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_username" label="COM_JTFORUM_HUB_USERNAME" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_bell" label="COM_JTFORUM_HUB_BELL" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_reply" label="COM_JTFORUM_HUB_REPLY" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_participation" label="COM_JTFORUM_HUB_PARTICIPATION" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_mention" label="COM_JTFORUM_HUB_MENTION" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_quote" label="COM_JTFORUM_HUB_QUOTE" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_follow" label="COM_JTFORUM_HUB_FOLLOW" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_like" label="COM_JTFORUM_HUB_LIKE" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_solution" label="COM_JTFORUM_HUB_SOLUTION" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_refresh" label="COM_JTFORUM_HUB_REFRESH" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="0"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_online" label="COM_JTFORUM_HUB_ONLINE" description="COM_JTFORUM_HUB_POLICY" type="list" filter="integer" default="1">
+            <option value="0">JDISABLED</option>
+            <option value="1">COM_JTFORUM_HUB_OPTIN</option>
+            <option value="2">COM_JTFORUM_HUB_OPTOUT</option>
+        </field>
+        <field name="hub_stats" label="COM_JTFORUM_HUB_STATS" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="1"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_pm" label="COM_JTFORUM_HUB_PM" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="0"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="hub_daily" label="COM_JTFORUM_HUB_DAILY" type="number" default="30" min="1" max="500" filter="integer"/>
+        <field name="hub_interval" label="COM_JTFORUM_HUB_INTERVAL" type="number" default="30" min="1" max="3600" filter="integer"/>
+    </fieldset>
+    <fieldset name="sharing" label="COM_JTFORUM_SHARING">
+        <field name="sharing_enabled" label="COM_JTFORUM_RC_SHARING_ENABLED" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="share_style" label="COM_JTFORUM_RC_SHARE_STYLE" type="list" default="dropdown"><option value="dropdown">COM_JTFORUM_RC_SHARE_STYLE_DROPDOWN</option><option value="icons">COM_JTFORUM_RC_SHARE_STYLE_ICONS</option><option value="inline">COM_JTFORUM_RC_SHARE_STYLE_INLINE</option></field>
+        <field name="share_icons" label="COM_JTFORUM_RC_SHARE_ICONS" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="share_copy" label="COM_JTFORUM_RC_SHARE_COPY" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="share_native" label="COM_JTFORUM_RC_SHARE_NATIVE" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="share_reddit" label="COM_JTFORUM_RC_SHARE_REDDIT" type="radio" layout="joomla.form.field.radio.switcher" default="0" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="share_mail" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="COM_JTFORUM_SHARE_EMAIL">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="share_whatsapp" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="WhatsApp">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="share_telegram" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="Telegram">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="share_facebook" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="Facebook">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="share_x" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="X">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="share_linkedin" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="LinkedIn">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+    </fieldset>
+    <fieldset name="topic_display" label="COM_JTFORUM_RC_TOPIC_DISPLAY">
+        <field name="compact_actions" label="COM_JTFORUM_RC_COMPACT_ACTIONS" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="show_follow" label="COM_JTFORUM_RC_SHOW_FOLLOW" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="show_notify" label="COM_JTFORUM_RC_SHOW_NOTIFY" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="show_share" label="COM_JTFORUM_RC_SHOW_SHARE" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="show_technical" label="COM_JTFORUM_RC_SHOW_TECHNICAL" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="collapse_technical" label="COM_JTFORUM_RC_COLLAPSE_TECHNICAL" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="show_op" label="COM_JTFORUM_RC_SHOW_OP" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="show_unread" label="COM_JTFORUM_RC_SHOW_UNREAD" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="show_timeline" type="radio" label="COM_JTFORUM_SHOW_TIMELINE" default="1"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="member_preview" label="COM_JTFORUM_MEMBER_PREVIEW" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="member_signatures" label="COM_JTFORUM_MEMBER_MEMBER_SIGNATURES" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+    </fieldset>
+    <fieldset name="social_meta" label="COM_JTFORUM_RC_SOCIAL_META">
+        <field name="og_enabled" label="COM_JTFORUM_RC_OG_ENABLED" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="x_enabled" label="COM_JTFORUM_RC_X_ENABLED" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="x_card" label="COM_JTFORUM_RC_X_CARD" type="list" default="summary_large_image"><option value="summary_large_image">COM_JTFORUM_RC_X_CARD_SUMMARY_LARGE_IMAGE</option><option value="summary">COM_JTFORUM_RC_X_CARD_SUMMARY</option></field>
+        <field name="x_site" label="COM_JTFORUM_RC_X_SITE" type="text"/>
+        <field name="social_image" label="COM_JTFORUM_RC_SOCIAL_IMAGE" type="media"/>
+        <field name="category_image" label="COM_JTFORUM_RC_CATEGORY_IMAGE" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="social_brand" label="COM_JTFORUM_RC_SOCIAL_BRAND" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="meta_description" label="COM_JTFORUM_RC_META_DESCRIPTION" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="meta_length" label="COM_JTFORUM_RC_META_LENGTH" type="number" min="50" max="320" default="160"/>
+        <field name="canonical_enabled" label="COM_JTFORUM_RC_CANONICAL_ENABLED" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="structured_data" label="COM_JTFORUM_RC_STRUCTURED_DATA" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="breadcrumb_schema" label="COM_JTFORUM_RC_BREADCRUMB_SCHEMA" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="qa_schema" label="COM_JTFORUM_RC_QA_SCHEMA" type="radio" layout="joomla.form.field.radio.switcher" default="0" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+    </fieldset>
+    <fieldset name="participation" label="COM_JTFORUM_MEMBER_SETTINGS">
+        <field name="approval" type="radio" layout="joomla.form.field.radio.switcher" default="0" filter="integer" label="COM_JTFORUM_APPROVAL"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="private_website" type="radio" layout="joomla.form.field.radio.switcher" default="0" filter="integer" label="COM_JTFORUM_PRIVATE_WEBSITE"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="member_pages" label="COM_JTFORUM_MEMBER_MEMBER_PAGES" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="member_icons" label="COM_JTFORUM_MEMBER_ICONS" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+
+        <field name="verified_groups" label="COM_JTFORUM_MEMBER_GROUPS" description="COM_JTFORUM_MEMBER_GROUPS_DESC" type="usergrouplist" multiple="true" filter="intarray" layout="joomla.form.field.list-fancy-select" />
+        <field name="member_avatars" label="COM_JTFORUM_MEMBER_MEMBER_AVATARS" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+
+        <field name="member_likes" label="COM_JTFORUM_MEMBER_MEMBER_LIKES" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="member_solutions" label="COM_JTFORUM_MEMBER_MEMBER_SOLUTIONS" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="edit_minutes" label="COM_JTFORUM_MEMBER_EDIT_MINUTES" type="number" default="0" min="0" max="525600" filter="integer"/>
+        <field name="min_chars" label="COM_JTFORUM_MEMBER_MIN_CHARS" type="number" default="1" min="1" max="10000" filter="integer"/>
+        <field name="max_chars" label="COM_JTFORUM_MEMBER_MAX_CHARS" type="number" default="10000" min="1" max="10000" filter="integer"/>
+        <field name="topic_page" label="COM_JTFORUM_MEMBER_TOPIC_PAGE" type="number" default="30" min="5" max="100" filter="integer"/>
+        <field name="reply_page" label="COM_JTFORUM_MEMBER_REPLY_PAGE" type="number" default="50" min="5" max="100" filter="integer"/>
+        <field name="actions_per_minute" type="number" label="COM_JTFORUM_ACTIONS_PER_MINUTE" default="30" min="1" max="600" filter="integer"/>
+    </fieldset>
+    <fieldset name="appearance" label="COM_JTFORUM_APPEARANCE">
+        <field name="show_credit" type="radio" layout="joomla.form.field.radio.switcher" default="1" filter="integer" label="COM_JTFORUM_CREDIT">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="editor_height" type="number" label="COM_JTFORUM_EDITOR_HEIGHT" min="240" max="800" default="360" filter="integer"/>
+        <field name="appearance" type="list" label="COM_JTFORUM_APPEARANCE" default="auto" filter="cmd">
+            <option value="auto">COM_JTFORUM_AUTO</option>
+            <option value="light">COM_JTFORUM_LIGHT</option>
+            <option value="dark">COM_JTFORUM_DARK</option>
+        </field>
+        <field name="accent" type="list" label="COM_JTFORUM_ACCENT" default="ocean" filter="cmd">
+            <option value="ocean">COM_JTFORUM_OCEAN</option>
+            <option value="pine">COM_JTFORUM_PINE</option>
+            <option value="berry">COM_JTFORUM_BERRY</option>
+        </field>
+        <field name="sidebar" type="list" label="COM_JTFORUM_SIDEBAR" default="tinted" filter="cmd">
+            <option value="tinted">COM_JTFORUM_TINTED</option>
+            <option value="neutral">COM_JTFORUM_NEUTRAL</option>
+        </field>
+        <field name="surface" type="list" label="COM_JTFORUM_SURFACE" default="neutral" filter="cmd">
+            <option value="neutral">COM_JTFORUM_NEUTRAL</option>
+            <option value="tinted">COM_JTFORUM_TINTED</option>
+        </field>
+        <field name="radius" type="list" label="COM_JTFORUM_RADIUS" default="soft" filter="cmd">
+            <option value="soft">COM_JTFORUM_SOFT</option>
+            <option value="round">COM_JTFORUM_ROUND</option>
+            <option value="square">COM_JTFORUM_SQUARE</option>
+        </field>
+        <field name="guest_login" type="radio" label="COM_JTFORUM_GUEST_LOGIN"
+            description="COM_JTFORUM_GUEST_LOGIN_DESC" default="1"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="guest_discussion" type="radio" label="COM_JTFORUM_GUEST_DISCUSSION"
+            description="COM_JTFORUM_GUEST_DISCUSSION_DESC" default="1"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="guest_register" type="radio" label="COM_JTFORUM_GUEST_REGISTER"
+            description="COM_JTFORUM_GUEST_REGISTER_DESC" default="1"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="show_sidebar" type="radio" label="COM_JTFORUM_SHOW_SIDEBAR" default="1"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="show_sidebar_tags" type="radio" label="COM_JTFORUM_SHOW_SIDEBAR_TAGS" default="1"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="compact_sidebar" type="radio" label="COM_JTFORUM_COMPACT_SIDEBAR" default="0"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+
+        <field name="show_contents" type="radio" label="COM_JTFORUM_SHOW_CONTENTS" default="1"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="featured" type="category" extension="com_jtforum" multiple="true"
+            label="COM_JTFORUM_FEATURED" filter="intarray" layout="joomla.form.field.list-fancy-select" />
+    </fieldset>
+    <fieldset name="discovery" label="COM_JTFORUM_DISCOVERY">
+        <field name="welcome" type="text" label="COM_JTFORUM_WELCOME" filter="string" maxlength="120" />
+        <field name="intro" type="textarea" label="COM_JTFORUM_INTRO" filter="string" maxlength="500" />
+        <field name="show_welcome" type="radio" label="COM_JTFORUM_SHOW_WELCOME" default="1"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="show_search" type="radio" label="COM_JTFORUM_SHOW_SEARCH" default="1"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="show_categories" type="radio" label="COM_JTFORUM_SHOW_CATEGORIES" default="1"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="compact" type="radio" label="COM_JTFORUM_COMPACT" default="0"
+            filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+    </fieldset>
+    <fieldset name="reports" label="COM_JTFORUM_REPORT_SETTINGS" description="COM_JTFORUM_REPORT_SETTINGS_DESC">
+        <field name="report_button" type="text" hint="COM_JTFORUM_REPORT" label="COM_JTFORUM_REPORT_BUTTON_LABEL" filter="string" maxlength="40" />
+        <field name="report_reason" type="text" hint="COM_JTFORUM_REPORT_REASON" label="COM_JTFORUM_REPORT_REASON_LABEL" filter="string" maxlength="80" />
+        <field name="report_placeholder" type="text" hint="COM_JTFORUM_REPORT_PLACEHOLDER" label="COM_JTFORUM_REPORT_PLACEHOLDER_LABEL" filter="string" maxlength="80" />
+        <field name="report_submit" type="text" hint="COM_JTFORUM_REPORT_SUBMIT" label="COM_JTFORUM_REPORT_SUBMIT_LABEL" filter="string" maxlength="40" />
+        <field name="report_received" type="text" hint="COM_JTFORUM_REPORT_RECEIVED" label="COM_JTFORUM_REPORT_RECEIVED_LABEL" filter="string" maxlength="250" />
+        <field name="report_spam" type="text" hint="COM_JTFORUM_REPORT_SPAM" label="COM_JTFORUM_REPORT_SPAM" filter="string" maxlength="80" />
+        <field name="report_abuse" type="text" hint="COM_JTFORUM_REPORT_ABUSE" label="COM_JTFORUM_REPORT_ABUSE" filter="string" maxlength="80" />
+        <field name="report_other" type="text" hint="COM_JTFORUM_REPORT_OTHER" label="COM_JTFORUM_REPORT_OTHER" filter="string" maxlength="80" />
+        <field name="report_extra" type="subform" multiple="true" max="12"
+            addruleprefix="JoomlaTR\Component\JtForum\Administrator\Rule" validate="reasons" message="COM_JTFORUM_REPORT_EXTRA_INVALID"
+            layout="joomla.form.field.subform.repeatable-grid" buttons="add,remove" label="COM_JTFORUM_REPORT_EXTRA"
+            description="COM_JTFORUM_REPORT_EXTRA_DESC">
+            <form>
+                <field name="code" type="text" label="COM_JTFORUM_REPORT_CODE" required="true" maxlength="16"
+                    filter="string"
+                    pattern="^(?!(spam|abuse|other)$)[a-z][a-z0-9_]{0,15}$" />
+                <field name="label" type="text" label="COM_JTFORUM_REPORT_TEXT" required="true" filter="string" maxlength="80" />
+            </form>
+        </field>
+    </fieldset>
+    <fieldset name="notifications" label="COM_JTFORUM_MAIL_SETTINGS">
+        <field name="mail_notifications" type="radio" label="COM_JTFORUM_MAIL_ENABLE"
+            description="COM_JTFORUM_MAIL_ENABLE_DESC" default="0" filter="integer"
+            layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+    </fieldset>
+    <fieldset name="attachments" label="COM_JTFORUM_ATTACHMENTS">
+        <field name="attachments_enabled" type="radio" label="COM_JTFORUM_ATTACHMENTS_ENABLE"
+            default="0" filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="attachment_png" type="radio" label="COM_JTFORUM_ATTACHMENT_PNG"
+            default="1" filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="attachment_jpeg" type="radio" label="COM_JTFORUM_ATTACHMENT_JPEG"
+            default="1" filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="attachment_webp" description="COM_JTFORUM_ATTACHMENT_WEBP_DESC" type="radio" label="COM_JTFORUM_ATTACHMENT_WEBP"
+            default="1" filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="attachment_pdf" type="radio" label="COM_JTFORUM_ATTACHMENT_PDF"
+            default="1" filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="attachment_txt" type="radio" label="COM_JTFORUM_ATTACHMENT_TXT"
+            default="1" filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="attachment_zip" label="COM_JTFORUM_ATTACHMENT_ZIP" description="COM_JTFORUM_ZIP_HELP" type="radio" layout="joomla.form.field.radio.switcher" filter="integer" default="0"><option value="0">JNO</option><option value="1">JYES</option></field>
+        <field name="attachment_storage_base" type="text" label="COM_JTFORUM_STORAGE_BASE"
+            description="COM_JTFORUM_STORAGE_BASE_DESC" filter="string" />
+        <field name="quota_mib" type="number" label="COM_JTFORUM_QUOTA_MIB" default="512" min="1" max="1048576" filter="integer"/>
+
+        <field name="attachment_count" type="number" label="COM_JTFORUM_ATTACHMENT_COUNT"
+            default="3" min="1" max="3" filter="integer"/>
+        <field name="attachment_kib" type="number" label="COM_JTFORUM_ATTACHMENT_SIZE"
+            default="1024" min="1" max="1024" filter="integer"/>
+    </fieldset>
+    <fieldset name="permissions" label="JCONFIG_PERMISSIONS_LABEL">
+        <field name="rules" type="rules" label="JCONFIG_PERMISSIONS_LABEL"
+            filter="rules" validate="rules" component="com_jtforum" section="component"/>
+    </fieldset>
+    <fieldset name="removal" label="COM_JTFORUM_REMOVAL">
+        <field name="removal_mode" type="list" label="COM_JTFORUM_MODE"
+            description="COM_JTFORUM_MODE_DESC" default="block" filter="cmd" validate="options">
+            <option value="block">COM_JTFORUM_BLOCK_REMOVAL</option>
+            <option value="keep">COM_JTFORUM_KEEP</option>
+            <option value="purge">COM_JTFORUM_PURGE</option>
+        </field>
+    </fieldset>
+</config>
