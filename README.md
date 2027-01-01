@@ -1,6 +1,6 @@
 # JT Forum for Joomla 6
 
-[Download 1.5.1](https://github.com/JoomTheme-Extensions/JTForum/releases/download/v1.5.1/pkg_jtforum-1.5.1.zip) · [Project website](https://joomtheme-extensions.github.io/JTForum/) · [Live demo](https://www.rotabizde.com/jt-forum) · [Release notes](https://github.com/JoomTheme-Extensions/JTForum/releases/tag/v1.5.1)
+[Download 1.5.1](https://github.com/JoomTheme-Extensions/JTForum/releases/download/v1.5.1/pkg_jtforum-1.5.1.zip) · [Project website](https://joomtheme-extensions.github.io/JTForum/) · [View demo](https://joomtheme-extensions.github.io/JTForum/#screenshots) · [Release notes](https://github.com/JoomTheme-Extensions/JTForum/releases/tag/v1.5.1)
 
 JT Forum adds discussion boards and community support to an existing Joomla site. Members sign in with their Joomla accounts, ask questions and mark helpful replies as solutions. Administrators manage categories, permissions and moderation from Joomla.
 
