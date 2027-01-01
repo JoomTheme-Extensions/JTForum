@@ -1,1 +1,17 @@
-
+<?xml version='1.0' encoding='utf-8'?>
+<updates>
+  <update>
+    <name>JT Forum</name>
+    <element>pkg_jtforum</element>
+    <type>package</type>
+    <version>1.5.0</version>
+    <infourl title="JT Forum 1.5.0">https://github.com/JoomTheme-Extensions/JTForum/releases/tag/v1.5.0</infourl>
+    <downloads>
+      <downloadurl type="full" format="zip">https://github.com/JoomTheme-Extensions/JTForum/releases/download/v1.5.0/pkg_jtforum-1.5.0.zip</downloadurl>
+    </downloads>
+    <sha256>764b81450bad2d7ef6cde4a292ecf7124ff26148a8974b31e87575e039a4641e</sha256>
+    <tags><tag>stable</tag></tags>
+    <targetplatform name="joomla" version="6\.(?:2\.(?:[2-9]|[1-9][0-9]+)|(?:[3-9]|[1-9][0-9]+)\.)" />
+    <php_minimum>8.3.0</php_minimum>
+  </update>
+</updates>

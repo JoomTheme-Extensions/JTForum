@@ -1,1 +1,19 @@
-
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+  <changelog>
+    <element>pkg_jtforum</element>
+    <type>package</type>
+    <version>1.5.0</version>
+    <addition><item>Member center, private messages, favorites, notifications and activity preferences.</item></addition>
+    <change><item>Optional ZIP uploads and topic badges. The dashboard now has a collapsible list of recent topics.</item></change>
+    <fix><item>PostgreSQL migration retries, avatar memory checks, logout and structured dates.</item></fix>
+  </changelog>
+  <changelog>
+    <element>pkg_jtforum</element>
+    <type>package</type>
+    <version>1.4.0</version>
+    <addition><item>Member profiles, moderation tools, read tracking, topic sharing and social metadata.</item></addition>
+    <change><item>Author indexes for topic and reply history. Back up before upgrading large installations.</item></change>
+    <fix><item>Correct PostgreSQL index detection by Joomla Database Maintenance.</item></fix>
+  </changelog>
+</changelogs>
