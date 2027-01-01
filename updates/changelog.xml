@@ -3,6 +3,14 @@
   <changelog>
     <element>pkg_jtforum</element>
     <type>package</type>
+    <version>1.5.1</version>
+    <addition><item>Choose whether to block removal, retain forum data for a same-site reinstall or permanently delete forum data.</item></addition>
+    <change><item>The JT Forum by JoomTheme footer link is enabled by default. Saved preferences are respected. Manage it under Options &gt; Appearance.</item></change>
+    <fix><item>Clearer uninstall instructions and a readable package name.</item></fix>
+  </changelog>
+  <changelog>
+    <element>pkg_jtforum</element>
+    <type>package</type>
     <version>1.5.0</version>
     <addition><item>Member center, private messages, favorites, notifications and activity preferences.</item></addition>
     <change><item>Optional ZIP uploads and topic badges. The dashboard now has a collapsible list of recent topics.</item></change>

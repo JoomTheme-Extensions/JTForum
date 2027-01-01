@@ -4,12 +4,12 @@
     <name>JT Forum</name>
     <element>pkg_jtforum</element>
     <type>package</type>
-    <version>1.5.0</version>
-    <infourl title="JT Forum 1.5.0">https://github.com/JoomTheme-Extensions/JTForum/releases/tag/v1.5.0</infourl>
+    <version>1.5.1</version>
+    <infourl title="JT Forum 1.5.1">https://github.com/JoomTheme-Extensions/JTForum/releases/tag/v1.5.1</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://github.com/JoomTheme-Extensions/JTForum/releases/download/v1.5.0/pkg_jtforum-1.5.0.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://github.com/JoomTheme-Extensions/JTForum/releases/download/v1.5.1/pkg_jtforum-1.5.1.zip</downloadurl>
     </downloads>
-    <sha256>764b81450bad2d7ef6cde4a292ecf7124ff26148a8974b31e87575e039a4641e</sha256>
+    <sha256>79e66d02cb5f0bb7e194efce3831bb231e2c6cdc763a9bb8b34c43386e30724c</sha256>
     <tags><tag>stable</tag></tags>
     <targetplatform name="joomla" version="6\.(?:2\.(?:[2-9]|[1-9][0-9]+)|(?:[3-9]|[1-9][0-9]+)\.)" />
     <php_minimum>8.3.0</php_minimum>
